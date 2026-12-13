@@ -1,0 +1,16 @@
+,mutual information (train),"permutation importance, MAE increase in W (validation)"
+sin_1,0.9017,0.313
+phase_min,0.8984,0.0688
+cos_1,0.8972,0.0066
+orbit_ago,0.7935,1.7407
+last_minute,0.5412,0.0072
+last_slot,0.5357,0.0593
+sun_level,0.2616,-0.0003
+SYM_H_min_6h,0.0317,-0.0004
+AE,0.0188,0.0004
+log_P10,0.0148,0.0001
+SYM_H,0.0072,-0.0003
+sw_speed_lag30,0.0014,0.0008
+Bz,0.0,-0.0002
+sw_speed,0.0,-0.0002
+sw_density,0.0,-0.0003

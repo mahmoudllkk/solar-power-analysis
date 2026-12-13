@@ -1,0 +1,5 @@
+set,n features,validation MAE (W),validation RMSE (W),fit+predict seconds
+A schedule,19,0.0931,0.1675,0.948
+B history,4,0.1031,0.1947,0.2342
+C schedule+history,23,0.1011,0.1909,1.6489
+D all,31,0.1021,0.1932,1.7792

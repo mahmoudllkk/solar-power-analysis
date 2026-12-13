@@ -1,0 +1,7 @@
+model,inputs,fit seconds (train+val),predict µs per slot,model size (kB),validation MAE (W)
+Fourier ridge,18,0.003,0.63,1.6,0.0931
+Extra trees,19,0.099,10.01,620.0,0.0931
+Gradient boosting,19,0.684,15.02,453.5,0.0931
+Persistence,1,0.0,,0.0,0.5619
+Orbit-ago,1,0.0,,0.0,0.129
+Phase climatology,1,0.0,,0.1,0.0931

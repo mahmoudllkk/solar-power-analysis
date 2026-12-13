@@ -1,0 +1,6 @@
+quantity,orbit-to-orbit sd,detectable shift,detectable shift % of quiet
+P1 power (W),0.0357,0.0172,0.7172
+P2 power (W),0.0293,0.0141,0.6982
+total power (W),0.0458,0.0221,0.5004
+P1 voltage (V),0.015,0.0073,0.0908
+P1 current (A),0.0044,0.0021,0.7067

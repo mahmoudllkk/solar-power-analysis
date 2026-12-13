@@ -1,0 +1,6 @@
+model,settings,CV MAE (W)
+Fourier ridge,"K=3, alpha=10",0.3901
+Fourier ridge,"K=6, alpha=0.1",0.2881
+Fourier ridge,"K=9, alpha=0.1",0.0915
+Extra trees,"{'max_features': 0.3, 'min_samples_leaf': 50}",0.0914
+Gradient boosting,"{'learning_rate': 0.1, 'max_leaf_nodes': 31, 'min_samples_leaf': 20}",0.0914

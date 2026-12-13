@@ -1,0 +1,6 @@
+step,time,memory,measured seconds
+"Build features (shifts, rolling windows)","O(n·w) worst case, O(n·p) with running sums",O(n·p),0.006
+Spearman relevance + lag scan (L delays),O(L·p·n log n),O(n),
+Mutual information (k-NN estimator),O(p·n log n),O(n),0.192
+Compare 4 feature sets (gradient boosting),O(S·T·n·p) after binning,O(n·p),4.611
+Permutation importance,O(R·p·cost of one predict) = O(R·p·n·T·d),O(n·p),7.048

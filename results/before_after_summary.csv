@@ -1,0 +1,4 @@
+,rows,time step,timestamped rows,fill-code cells,missing cells in model inputs
+telemetry (raw),38876,1 min,38876,0,0
+space weather (raw),8641,5 min (two clocks),7773,16156,8692
+integrated table,7775,5 min (one clock),7775,0,0

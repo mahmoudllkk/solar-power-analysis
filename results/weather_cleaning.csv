@@ -1,0 +1,23 @@
+,missing before,missing after fill-code removal,longest gap (5-min slots),missing after 30-min forward fill
+proton_density,292,292,10,7
+proton_temp,292,292,10,7
+sw_density,0,0,0,0
+sw_speed,0,0,0,0
+sw_temp,0,0,0,0
+AE,0,0,0,0
+AL,0,0,0,0
+AU,0,0,0,0
+SYM_D,0,0,0,0
+SYM_H,0,0,0,0
+ASY_D,0,0,0,0
+ASY_H,0,0,0,0
+Bx,0,0,0,0
+By,0,0,0,0
+Bz,0,0,0,0
+P1,7,7,2,0
+P5,7,7,2,0
+P10,7,7,2,0
+P30,7,7,2,0
+P50,7,7,2,0
+P100,7,7,2,0
+E2_0,5,5,2,0

@@ -1,0 +1,7 @@
+,test MAE (W),95% CI low,95% CI high
+Persistence,0.559,0.5535,0.5646
+Orbit-ago,0.1273,0.1189,0.1346
+Phase climatology,0.0916,0.0882,0.0945
+Fourier ridge,0.0917,0.0882,0.0944
+Extra trees,0.0916,0.0882,0.0945
+Gradient boosting,0.0916,0.0882,0.0944
